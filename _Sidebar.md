@@ -5,7 +5,7 @@
 - [La app, módulo por módulo](features)
 
 **Desarrollo**
-- [API Guide](development-api)
+- [Guía del API](development-api)
 - [Panel Admin](development-api-admin)
 - [Comunicados y loro](development-api-comunicados)
 - [Eventos (Módulo X)](development-api-eventos)
@@ -13,9 +13,9 @@
 - [Logs de raid](development-api-raid-logs)
 - [Roster](development-api-roster)
 - [XP](development-api-xp)
-- [Architecture Overview](development-architecture)
+- [Arquitectura](development-architecture)
 - [Imágenes e iconos](development-brand-assets)
-- [Discord Bot Guide](development-discord-bot)
+- [Guía del bot](development-discord-bot)
 - [Cómo se construyó](development-process)
-- [Railway Operations](development-railway-operations)
+- [Operación en Railway](development-railway-operations)
 - [Colores de los roles](development-role-colors)
